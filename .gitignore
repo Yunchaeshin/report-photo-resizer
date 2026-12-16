@@ -1,0 +1,8 @@
+/build/
+/dist/
+/archive/
+*.user
+*.pfx
+*.key
+*.pem
+.env*
