@@ -1,0 +1,9 @@
+<Viewbox xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" Stretch="Uniform">
+  <Canvas Width="64" Height="64">
+    <Rectangle Width="64" Height="64" RadiusX="16" RadiusY="16" Fill="#087969"/>
+    <Rectangle Canvas.Left="10" Canvas.Top="13" Width="44" Height="38" RadiusX="7" RadiusY="7" Fill="#F5FFFC"/>
+    <Ellipse Canvas.Left="17" Canvas.Top="20" Width="9" Height="9" Fill="#FFB449"/>
+    <Path Fill="#4AC4A5" Data="M14,42 L24,31 39,47 H18 Q14,47 14,43Z"/>
+    <Path Fill="#087969" Data="M21,47 L37,26 Q39,23 41,26 L50,38 V43 Q50,47 46,47Z"/>
+  </Canvas>
+</Viewbox>
